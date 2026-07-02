@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">&lt;Dev/&gt;</div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Seray Seif eddine</h1>
+            <p class="hero-title">Electronics Developer & Hardware Engineer</p>
+            <p class="hero-desc">PCB design, Embedded systems development, IoT solutions.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="circuit-board">
+                <div class="trace t1"></div>
+                <div class="trace t2"></div>
+                <div class="trace t3"></div>
+                <div class="node n1"></div>
+                <div class="node n2"></div>
+                <div class="node n3"></div>
+                <div class="node n4"></div>
+                <div class="node n5"></div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <section class="section section-dark" id="services">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#9881;</div>
+                    <h3>PCB Design & Layout</h3>
+                    <p>Design analog and digital electronic circuits for embedded applications. Create complete schematics, select components, and develop PCB layouts ready for fabrication.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9000;</div>
+                    <h3>Embedded Systems Development</h3>
+                    <p>Develop embedded applications in C/C++ for Arduino, ESP32, STM32. Interface sensors, actuators, displays, and communication peripherals.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9783;</div>
+                    <h3>IoT Solutions</h3>
+                    <p>Build connected embedded systems using Wi-Fi and Bluetooth. Develop IoT applications for wireless monitoring, remote control, and sensor data collection.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Control Systems</h3>
+                    <p>Develop embedded control systems for automation applications. Implement feedback algorithms to monitor and control physical systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A selection of electronics projects</p>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project1.jpg" alt="CCCV BMS Circuit" onerror="this.style.display='none'; this.parentElement.classList.add('placeholder');">
+                        <div class="project-overlay">
+                            <span class="project-tag">Power Electronics</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>CCCV BMS Circuit</h3>
+                        <p>Constant Current / Constant Voltage battery management system for safe and efficient charging. Implements multi-stage charging profiles.</p>
+                        <div class="project-tech">
+                            <span>Power Electronics</span><span>BMS</span><span>KiCad</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project2.jpg" alt="AGV Control Circuit" onerror="this.style.display='none'; this.parentElement.classList.add('placeholder');">
+                        <div class="project-overlay">
+                            <span class="project-tag">Embedded Systems</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AGV Control Circuit</h3>
+                        <p>Automated Guided Vehicle control system with motor drivers, encoder feedback, and path planning logic. Real-time embedded control for precise navigation and obstacle handling.</p>
+                        <div class="project-tech">
+                            <span>STM32</span><span>Motor Control</span><span>KiCad</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project3.jpg" alt="Electromagnetic Levitation" onerror="this.style.display='none'; this.parentElement.classList.add('placeholder');">
+                        <div class="project-overlay">
+                            <span class="project-tag">Analog / Control</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Electromagnetic Levitation</h3>
+                        <p>Feedback-controlled electromagnet system that levitates a permanent magnet using real-time position sensing and PID regulation for stable levitation.</p>
+                        <div class="project-tech">
+                            <span>PID Control</span><span>Sensors</span><span>KiCad</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project4.jpg" alt="Robotic Arm Controller" onerror="this.style.display='none'; this.parentElement.classList.add('placeholder');">
+                        <div class="project-overlay">
+                            <span class="project-tag">Robotics</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Robotic Arm Controller</h3>
+                        <p>Control circuit for a 3-DOF robotic arm with cl-time inverse kinematics computation. Handles servo/motor coordination, trajectory planning.</p>
+                        <div class="project-tech">
+                            <span>Arduino</span><span>Inverse Kinematics</span><span>KiCad</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/project5.jpg" alt="Smart Farm IoT System" onerror="this.style.display='none'; this.parentElement.classList.add('placeholder');">
+                        <div class="project-overlay">
+                            <span class="project-tag">IoT</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Smart Farm IoT System</h3>
+                        <p>Embedded system for precision agriculture — monitors soil moisture, temperature, humidity, and light levels. Wireless sensor nodes with cloud dashboard for remote farm management.</p>
+                        <div class="project-tech">
+                            <span>ESP32</span><span>IoT</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img src="" alt="Project preview" id="lightbox-img">
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
